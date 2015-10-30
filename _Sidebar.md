@@ -1,1 +1,2 @@
-## study schedule & 
+## study schedule & contents
+* [[lists]]
