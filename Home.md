@@ -1,4 +1,5 @@
 #### iOS study of Mamamoo!
 
 * question -> issue
-* schudule or writing down -> wiki
+* schedule or writing down -> wiki
+* code example -> code
