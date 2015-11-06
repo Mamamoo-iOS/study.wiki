@@ -32,6 +32,7 @@ release method -> 1--
 * @autoreleasepool { } 사용 / NOT NSAutoreleasepool
 
 * 자동 참조 카운팅 관리 규칙
+
 - 프로퍼티 속성
     - retain, copy는 사용하지 않는다. retain 속성의 성질을 이용해야 한다면, strong을 사용합니다.
     - assign 대신에 weak를 사용합니다. ex) __weak NSString *s 
