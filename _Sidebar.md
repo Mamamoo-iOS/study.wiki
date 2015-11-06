@@ -1,4 +1,4 @@
 ## study schedule & contents
-* [[lists]]
+* [[schedule list]]
 =============================
 * [[memory management]]
