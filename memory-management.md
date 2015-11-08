@@ -36,3 +36,6 @@
     - 프로퍼티 속성
         - retain, copy는 사용하지 않는다. retain 속성의 성질을 이용해야 한다면, strong을 사용합니다.
         - assign 대신에 weak를 사용합니다. ex) __weak NSString *s 
+    - 약한 참조(in ARC 어장)와 강한 참조(out of ARC 어장)
+        - 강한참조 : 참조 카운터 값에 영향을 준다. ex)__strong NSString *s1(default)
+        - 약한참조 : 참조 카운터 값에 영향을 주지 않는다. ex) __weak NSString *s2(NECESSARY to express the keyword '__weak')
