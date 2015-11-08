@@ -13,6 +13,7 @@
     * alloc, new, copy로 인스턴스 생성시 -> 1개로 시작
     * retain method -> 1++
     * release method -> 1-- 
+    * 참조카운터가 0이 되면 인스턴스가 해제된다.
 
 * 인스턴스 속성 설정에 따른 참조카운터 방식
     - assign(default) : 참조카운터는 변화없이, 값이 대입된다.
@@ -29,10 +30,9 @@
 
 컴파일러가 retain, release 메소드르 자동으로 호출하여 객체의 참조카운터를 관리해준다.
 
-* @autoreleasepool { } 사용 / NOT NSAutoreleasepool
+* @autoreleasepool { } 사용 / NOT NSAutoreleasepool 메소드, [instance autorelease]
 
 * 자동 참조 카운팅 관리 규칙
-
-- 프로퍼티 속성
-    - retain, copy는 사용하지 않는다. retain 속성의 성질을 이용해야 한다면, strong을 사용합니다.
-    - assign 대신에 weak를 사용합니다. ex) __weak NSString *s 
+    - 프로퍼티 속성
+        - retain, copy는 사용하지 않는다. retain 속성의 성질을 이용해야 한다면, strong을 사용합니다.
+        - assign 대신에 weak를 사용합니다. ex) __weak NSString *s 
