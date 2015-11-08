@@ -9,15 +9,15 @@
 
 #### 참조 카운터
 
-객체마다 가지고 있는 값으로, 몇개의 포인터가 해당 객체를 참조하고 있는지 나타냅니다.
-alloc, new, copy로 인스턴스 생성시 -> 1개로 시작
-retain method -> 1++
-release method -> 1-- 
+- 객체마다 가지고 있는 값으로, 몇개의 포인터가 해당 객체를 참조하고 있는지 나타냅니다.
+    * alloc, new, copy로 인스턴스 생성시 -> 1개로 시작
+    * retain method -> 1++
+    * release method -> 1-- 
 
 * 인스턴스 속성 설정에 따른 참조카운터 방식
-- assign(default) : 참조카운터는 변화없이, 값이 대입된다.
-- retain : 참조카운터는 1 증가하고, 값이 대입된다.
-- copy: 같은 인스턴스를 복제하고, 값이 대입된다. 따라서 원래의 객체와 새로 복제된 객체 모두 변화하지 않은 같은 참조 카운터를 가진다.
+    - assign(default) : 참조카운터는 변화없이, 값이 대입된다.
+    - retain : 참조카운터는 1 증가하고, 값이 대입된다.
+    - copy: 같은 인스턴스를 복제하고, 값이 대입된다. 따라서 원래의 객체와 새로 복제된 객체 모두 변화하지 않은 같은 참조 카운터를 가진다.
 
 * **alloc,new,copy,retain <-> release !!!** <br />
 메모리누수를 막기 위해, alloc,new,copy,retain메소드가 불린 객체는 반드시 release메소드를 호출해야 합니다.
@@ -36,4 +36,3 @@ release method -> 1--
 - 프로퍼티 속성
     - retain, copy는 사용하지 않는다. retain 속성의 성질을 이용해야 한다면, strong을 사용합니다.
     - assign 대신에 weak를 사용합니다. ex) __weak NSString *s 
-    - 
