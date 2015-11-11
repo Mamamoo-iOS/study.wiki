@@ -11,7 +11,7 @@
         * YES _objc_yes 아마 1
         * NO _objc_no 아마 0
     * C언어는 int 사용하는 경우도...
-    * 
+    
 * **id**: 타입이랑 상관없이 담기 위해 void pointer 처럼 작용
 
 * **interface** (상호작용할 수 있는 접점)
