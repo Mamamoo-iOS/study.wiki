@@ -9,3 +9,5 @@
 
 ## 링크
 * [Ry's tutorials](http://rypress.com/tutorials/objective-c/index)
+* ARC와 strong, weak, 그리고 cycle (http://mac-ios-web.tistory.com/11)
+* 클래스 기본 문법 (http://rakuraku.tistory.com/category/?page=1)
