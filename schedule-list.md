@@ -5,4 +5,5 @@
 | 11. 2 | 5.컴포지션 6.소스 파일 8.Foundation Kit| 규원, 윤서, 은주|
 | 11. 6 | 9.메모리관리 10.객체초기화 11.프로퍼티 <br /> 그림으로 배우는 오브젝트씨-메모리관리, 프로퍼티 |규원,윤서,은주|
 | 11. 9 | 12.카테고리 13.프로토콜 14.블록과 동시실행| 규원,은주 |
-| 11.13 | [Ry's tut](http://rypress.com/tutorials/objective-c/index): function, property, class, method|??|
+| 11.13 | [Ry's tut](http://rypress.com/tutorials/objective-c/index): function, property, class, method|규원, 윤서, 은주|
+| 11.17 | 코코아북 2~3장 (~p.49)|???|
