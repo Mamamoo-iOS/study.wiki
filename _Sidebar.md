@@ -5,6 +5,7 @@
 ## 정리자료
 * [[memory management]]
 * [[lecture]]
+* [[method]]
 <br />
 
 ## 참고
