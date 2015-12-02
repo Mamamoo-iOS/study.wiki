@@ -7,6 +7,7 @@
 * [[lecture]]
 * [[method]]
 * [[MVC & delegate]]
+* [[NSNotificationCenter]]
 <br />
 
 ## 참고
