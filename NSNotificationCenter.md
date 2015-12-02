@@ -25,7 +25,7 @@ DataModel *model = [[DataModel alloc] init];
 ```
 // 새 매서드 생성
 -(void)didReceiveNotification:(NSNotification*)notification {
-  if ([notification.name isEqualToString:@"DataModelChange"]) {
+  if ([notification.name isEqualToString:@"DataModelChanged"]) {
     [model getTipAtIndex:0];
   }
 }
