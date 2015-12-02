@@ -6,6 +6,7 @@
 * [[memory management]]
 * [[lecture]]
 * [[method]]
+* [[MVC & delegate]]
 <br />
 
 ## 참고
